@@ -1,16 +1,16 @@
-https://docs.python.org/3/
-https://devdocs.io/
-https://react.dev/
-https://developer.mozilla.org/en-US/
-https://expressjs.com/
-https://www.npmjs.com/
-https://www.sqlite.org/index.html
-https://sequelize.org/
-https://learn.microsoft.com/en-us/docs/
-https://pip.pypa.io/en/stable/
-https://react-redux.js.org/
-https://flask.palletsprojects.com/en/2.2.x/
-https://wtforms.readthedocs.io/en/3.0.x/
-https://alembic.sqlalchemy.org/en/latest/
-https://getbootstrap.com/docs/4.1/getting-started/introduction/
-https://nextjs.org/docs/getting-started
+### https://docs.python.org/3/
+### https://devdocs.io/
+### https://react.dev/
+### https://developer.mozilla.org/en-US/
+### https://expressjs.com/
+### https://www.npmjs.com/
+### https://www.sqlite.org/index.html
+### https://sequelize.org/
+### https://learn.microsoft.com/en-us/docs/
+### https://pip.pypa.io/en/stable/
+### https://react-redux.js.org/
+### https://flask.palletsprojects.com/en/2.2.x/
+### https://wtforms.readthedocs.io/en/3.0.x/
+### https://alembic.sqlalchemy.org/en/latest/
+### https://getbootstrap.com/docs/4.1/getting-started/introduction/
+### https://nextjs.org/docs/getting-started
