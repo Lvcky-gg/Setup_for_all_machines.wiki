@@ -1,7 +1,7 @@
 Installing Node.JS
 Node.JS is Javascript Runtime Environment for running JavaScript files directly on a computer. JavaScript is built into every web browser, but if we want to run JavaScript directly without a browser, we need to install Node.JS.
 
-NOTE: We do not install Node.JS using the installer provided at the Node.JS website in this class. If you have this one installed, please uninstall it before proceeding with these instructions.
+NOTE: We do not install Node.JS using the installer provided at the Node.JS website If you have this one installed, please uninstall it before proceeding with these instructions.
 
 Node Version Manager (nvm)
 Often as developers we will need to juggle multiple projects on our computers, each running a different version of Node.JS. Because of this just installing a new version from the Node.JS website would be difficult and error prone.
@@ -61,7 +61,7 @@ Once you have done these steps, run nvm by itself at the command prompt. You sho
 Installing Node.JS
 Now that we have nvm installed and ready to go, we can use it to install a particular version of Node.JS.
 
-Currently in this course, we use version 16. While 14 and 12 should work as well, they are missing newer language features that you may come accross and would like to use.
+Currently in this course, we use version 16. While 14 and 12 should work as well, they are missing newer language features that you may come across and would like to use.
 
 Note only stick to LTS versions of Node.JS. This stands for Long Term Support. These are the stable versions of Node.JS. The Odd numbered releases such as 15 are experimental releases and should not be used for anything important. They are a way for people to test new releases of Node.JS, not something you should rely on for your code.
 
