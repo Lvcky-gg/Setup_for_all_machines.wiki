@@ -1,10 +1,8 @@
 https://www.python.org/downloads/
 Python Installation Instructions
-Python is the second programming language we will use in this course.
 
-Note: We do not install the python using the installer from the python.org website in this course. If you have one installed you should uninstall it before installing this version of python.
+Note: We do not install the python using the installer from the python.org website. If you have one installed you should uninstall it before installing this version of python.
 
-Currently the curriclum for this course is compatible with Python 3.9.
 
 Installing pyenv
 The first thing we need is to install the Python version manager ([pyenv](https://github.com/pyenv/pyenv)). This is similar to the nvm tool we used to install Node.JS, except it controls what versions of python we use on our system.
