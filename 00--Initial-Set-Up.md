@@ -9,7 +9,7 @@
 ### Step 8: Install postgres and sqlite3
 ### Step 9: Install python3
 
-#Setup for Mac
+# Setup for Mac
 ### Step 1: Add homebrew
 ### Step 2: Download VS code
 ### Step 3: Download Postman
@@ -19,7 +19,7 @@
 ### Step 7: Install postgres and sqlite3
 ### Step 8: Install python3
 
-#Setup for linux
+# Setup for linux
 ### Step 1: Download VS code
 ### Step 2: Download Postman
 ### Step 3: Download Docker
